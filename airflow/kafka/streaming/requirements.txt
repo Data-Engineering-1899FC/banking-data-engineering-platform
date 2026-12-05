@@ -1,3 +1,7 @@
--r requirements-consumer.txt
 streamlit>=1.37
 pandas>=2.0
+numpy
+plotly
+scikit-learn
+xgboost
+joblib
